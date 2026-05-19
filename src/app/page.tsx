@@ -11,13 +11,13 @@ export default function Home() {
                 CopilotKit
               </p>
               <h1 className="mt-2 text-2xl font-semibold tracking-tight">
-                AG-UI Lab
+                Dad Joke Lab
               </h1>
             </div>
             <div className="space-y-3 text-sm leading-6 text-zinc-400">
               <p>Runtime endpoint: /api/copilotkit</p>
               <p>Agent: default BuiltInAgent</p>
-              <p>Surface: CopilotChat</p>
+              <p>Component: showDadJoke</p>
             </div>
           </div>
           <div className="mt-8 rounded-md border border-zinc-800 bg-black px-3 py-2 font-mono text-xs text-zinc-300">

@@ -9,6 +9,9 @@ export const runtime = "nodejs";
 
 const builtInAgent = new BuiltInAgent({
   model: "openai:gpt-5.4-mini",
+  prompt:
+    "You are the learning agent for an AG-UI lab. Keep answers concise and playful. " +
+    "When the user asks for a dad joke, joke, pun, laugh, or something funny, call the showDadJoke tool.",
 });
 
 const copilotRuntime = new CopilotRuntime({
